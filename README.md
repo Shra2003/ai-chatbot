@@ -54,3 +54,5 @@ streamlit run app.py
 - How to separate concerns between API logic (chat.py) and UI logic (app.py)
 - How to keep secrets safe using environment variables and .gitignore
 
+# ai-chatbot
+AI chatbot with memory, persona switcher and token counter. Built with Python, Groq &amp; Streamlit
